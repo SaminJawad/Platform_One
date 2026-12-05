@@ -2,8 +2,6 @@
 
 A web-based railway ticketing system. Passengers search trains, pick seats, pay and hold a ticket. Admins manage stations, trains, schedules and fares. Built for **CSE 347: System Analysis and Design** at East West University.
 
-![Seat selection](demo/screenshots/01-login.png)
-
 https://github.com/user-attachments/assets/dd82ea46-c9c0-4920-bed2-3ebcdb7f2f1a
 
 ---
