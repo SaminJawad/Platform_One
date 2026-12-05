@@ -4,7 +4,7 @@ A web-based railway ticketing system. Passengers search trains, pick seats, pay 
 
 ![Seat selection](demo/screenshots/01-login.png)
 
-**Demo video:** [`demo/platform-one-walkthrough.mp4`](demo/platform-one-walkthrough.mp4)
+https://github.com/user-attachments/assets/dd82ea46-c9c0-4920-bed2-3ebcdb7f2f1a
 
 ---
 
