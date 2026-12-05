@@ -1,4 +1,4 @@
-# Platform One: Railway Management System
+# Platform One : Railway Management System
 
 A web-based railway ticketing system. Passengers search trains, pick seats, pay and hold a ticket. Admins manage stations, trains, schedules and fares. Built for **CSE 347: System Analysis and Design** at East West University.
 
