@@ -166,9 +166,18 @@ More are in [`demo/screenshots/`](demo/screenshots/).
 · Course : CSE 347 System Analysis and Design </br>
 · Instructor : Fouzia Risdin, Lecturer, Department of Computer Science & Enginnering, East West University
 
-| Name |
-|---|
-| Samin Jawad |
-| Shuchita Tarafder |
-| Syeda Raisa Tasnim |
-| Rakteem Saha Rudro |
+<table width="100%">
+  <thead>
+    <tr>
+      <th colspan="4" align="center">Team Members</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" width = "350px">Samin Jawad</td>
+      <td align="center" width = "350px">Shuchita Tarafder</td>
+      <td align="center" width = "350px">Syeda Raisa Tasnim</td>
+      <td align="center" width = "350px">Rakteem Saha Rudro</td>
+    </tr>
+  </tbody>
+</table>
